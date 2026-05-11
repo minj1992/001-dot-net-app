@@ -1,0 +1,70 @@
+ 2008  docker-compose up --build -d
+ 2009  docker logs enterprise-backend
+ 2010  docker-compose up --build -d
+ 2011  docker exec enterprise-backend ls -R /var/log/newrelic
+ 2012  docker exec enterprise-backend ls /var/log/newrelic/dotnet
+ 2013  docker exec enterprise-backend cat /var/log/newrelic/dotnet/newrelic_agent_Enterprise-Backend.log
+ 2014  docker-compose up --build -d
+ 2015  docker exec enterprise-backend ls /var/log/newrelic/dotnet
+ 2016  docker exec enterprise-backend find / -name "libNewRelicProfiler.so"
+ 2017  docker exec enterprise-backend printenv | grep -E "CORECLR|NEW_RELIC"
+ 2018  docker-compose up --build -d
+ 2019  docker exec enterprise-backend printenv | grep -E "CORECLR|NEW_RELIC"
+ 2020  docker exec enterprise-backend find / -name "libNewRelicProfiler.so"
+ 2021  docker logs enterprise-backend
+ 2022  docker exec enterprise-backend ls /var/log/newrelic/dotnet
+ 2023  docker-compose up --build -d
+ 2024  docker exec enterprise-backend ls /var/log/newrelic/dotnet
+ 2025  docker logs enterprise-backend
+ 2026  docker exec enterprise-backend ls -R /var/log/newrelic
+ 2027  docker exec enterprise-backend ldd /usr/local/newrelic-dotnet-agent/libNewRelicProfiler.so
+ 2028  docker exec enterprise-backend printenv | grep -E "CORECLR|NEW_RELIC"
+ 2029  docker exec enterprise-backend cat /var/log/newrelic/dotnet/NewRelic.Profiler.log
+ 2030  docker-compose up --build -d
+ 2031  docker exec enterprise-backend ls -R /var/log/newrelic
+ 2032  docker-compose down && docker-compose up --build -d
+ 2033  docker exec enterprise-backend ls -R /var/log/newrelic
+ 2034  docker-compose down && docker-compose up --build -d
+ 2035  docker exec enterprise-backend ls -R /var/log/newrelic
+ 2036  docker-compose down && docker-compose up --build -d
+ 2037  docker exec enterprise-backend ls -R /var/log/newrelic
+ 2038  docker exec enterprise-backend cat /proc/1/environ | tr '\0' '\n'
+ 2039  docker exec enterprise-backend file /usr/local/newrelic-dotnet-agent/libNewRelicProfiler.so
+ 2040  docker exec enterprise-backend uname -m
+ 2041  docker exec enterprise-backend grep -i "newrelic" /proc/1/maps
+ 2042  docker-compose down && docker-compose up --build -d
+ 2043  docker exec enterprise-backend ls -R /var/log/newrelic
+ 2044  docker exec enterprise-backend ls -R /app
+ 2045  docker-compose down && docker-compose up --build -d
+ 2046  docker exec enterprise-backend ls -R /app/newrelic/logs
+ 2047  docker exec enterprise-backend cat /app/newrelic/logs/NewRelic.Profiler.1.log
+ 2048  docker exec enterprise-backend ls -R /app/newrelic/logs
+ 2049  docker exec enterprise-backend cat /app/newrelic/logs/NewRelic.Profiler.1.log
+ 2050  docker logs enterprise-backend
+ 2051  docker-compose up --build -d
+ 2052  docker logs enterprise-backend
+ 2053  docker exec enterprise-backend cat /app/newrelic/logs/NewRelic.Profiler.1.log
+ 2054  docker exec enterprise-backend grep "Harvest" /app/newrelic/logs/newrelic_agent_Enterprise-App-DotNet.log
+ 2055  docker-compose down && docker-compose up --build -d
+ 2056  docker exec enterprise-backend grep "Harvest" /app/newrelic/logs/newrelic_agent_Enterprise-App-DotNet.log
+ 2057  docker logs enterprise-backend
+ 2058  docker exec enterprise-backend ls -R /app/newrelic/logs
+ 2059  docker exec enterprise-backend cat /app/newrelic/logs/NewRelic.Profiler.1.log
+ 2060  docker-compose down && docker-compose up --build -d
+ 2061  docker-compose down && docker-compose up --build -ddocker ps -a
+ 2062  docekr ps -a
+ 2063  docker ps -a
+ 2064  docker ps
+ 2065* docker-compose down && docker-compose updocker-compose up -d
+
+ 2066  docker-compose down && docker-compose up --build
+ 2067  docker-compose down && docker-compose up --build -d
+ 2068  docker exec enterprise-backend cat /app/newrelic/logs/NewRelic.Profiler.1.log
+ 2069  docker logs enterprise-backend
+ 2070  docker-compose up -d
+ 2071  docker exec enterprise-backend cat /app/newrelic/logs/NewRelic.Profiler.1.log
+ 2072  docker-compose down && docker-compose up --build -d
+ 2073  docker exec enterprise-backend cat /app/newrelic/logs/NewRelic.Profiler.1.log
+ 2074  docker images
+ 2075  history
+root@minj:/mnt/d/2025-job-support/2026-vishnu/001-dot-net-app/EnterpriseApp#

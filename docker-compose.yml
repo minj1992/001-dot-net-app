@@ -1,0 +1,43 @@
+services:
+  db:
+    image: mysql:8.0
+    container_name: enterprise-db
+    environment:
+      MYSQL_ROOT_PASSWORD: Login%12345
+      MYSQL_DATABASE: enterprise_db
+    ports:
+      - "3306:3306"
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: enterprise-backend
+    user: root
+    environment:
+      - ConnectionStrings__DefaultConnection=Server=db;Database=enterprise_db;User=root;Password=Login%12345;
+      - ASPNETCORE_URLS=http://+:8080
+      - NEW_RELIC_LICENSE_KEY=b0e64cedecb9c4f5963d658246b530ea117bNRAL
+      - NEW_RELIC_APP_NAME=Enterprise-App-DotNet
+    ports:
+      - "5071:8080"
+    depends_on:
+      db:
+        condition: service_healthy
+
+  frontend:
+    build:
+      context: ./client-app
+      dockerfile: Dockerfile
+      args:
+        - VITE_API_URL=http://localhost:5071/api
+    container_name: enterprise-frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
